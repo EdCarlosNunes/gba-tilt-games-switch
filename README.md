@@ -34,6 +34,38 @@
 
 ---
 
+## 📸 Capturas de Tela (Rodando no Nintendo Switch)
+
+### 1. Tela Principal (Visual NSO + Lombada GBA + Perfil & Troféus)
+Grade de capas com a lombada prata 3D do Game Boy Advance em todos os jogos, foto real do usuário do Switch no canto superior esquerdo e placar de pontos e troféus logo abaixo.  
+![Tela Principal](docs/screenshots/01_menu_principal.jpg)
+
+### 2. Sistema de Favoritos (Estrela Dourada)
+Marque seus jogos preferidos com **`Y`** para exibir a estrela dourada no canto da capa e filtre rapidamente pelo ícone de estrela na barra lateral.  
+![Favoritos](docs/screenshots/02_favoritos.jpg)
+
+### 3. Molduras de GBA + Filtro CRT Leve (TV de Tubo)
+Jogue com o filtro CRT leve a 60 FPS e escolha entre 5 molduras coloridas de GBA (Azul, Roxo, Verde, Vermelho, Amarelo), NSO Clássica ou Sem Moldura — com a tela encaixada na proporção exata 3:2.  
+![Moldura GBA e Filtro CRT](docs/screenshots/03_moldura_gba_crt.jpg)
+
+### 4. Notificação Pop-up de Troféus (Estilo PlayStation 5)
+Desbloqueie troféus **100% offline** durante o jogo com pop-up animado no canto superior direito mostrando o troféu em pixel art, título, descrição e pontuação.  
+![Pop-up de Troféu](docs/screenshots/04_popup_trofeu.jpg)
+
+### 5. Menu de Suspensão (`ZL + ZR`)
+Salve e carregue Pontos de Suspensão (Save States), troque o filtro de tela e alterne a moldura do GBA a qualquer momento sem sair do jogo.  
+![Menu de Suspensão](docs/screenshots/05_menu_suspensao.jpg)
+
+### 6. Aba de Conquistas & Troféus (Progresso por Jogo)
+Veja seu total de pontos, contagem de troféus (Platina, Ouro, Prata e Bronze) e a lista de jogos com capa, quantidade desbloqueada e porcentagem.  
+![Lista de Conquistas](docs/screenshots/06_lista_conquistas.jpg)
+
+### 7. Detalhes dos Troféus do Jogo
+Ao clicar (`A`) em qualquer jogo na aba de Conquistas, veja todos os troféus já **`[DESBLOQUEADO]`** e **`[BLOQUEADO]`**, com o objetivo de cada um.  
+![Detalhes dos Troféus](docs/screenshots/07_detalhes_trofeus.jpg)
+
+---
+
 ## 🎮 Controles
 
 | Botão no Switch | No Menu Principal | Durante o Jogo |
