@@ -1,0 +1,8 @@
+build/
+*.elf
+*.nacp
+*.map
+*.o
+*.d
+third_party/
+retroachievements.txt
