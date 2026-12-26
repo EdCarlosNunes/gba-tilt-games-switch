@@ -26,7 +26,7 @@ ROMFS		:=	romfs
 
 APP_TITLE	:=	Game Boy Advance - Nintendo Classics
 APP_AUTHOR	:=	Nintendo Classics Custom
-APP_VERSION	:=	1.0.0
+APP_VERSION	:=	1.0.1
 APP_ICON	:=	icon.jpg
 
 #---------------------------------------------------------------------------------
