@@ -421,6 +421,14 @@ static void openAchievementsModal(
                             openGameTrophiesView(renderer, font, smallFont, tinyFont, summary.games[cursor], config, trophyIcons);
                         }
                         break;
+                    case SWITCH_BTN_X: {
+                        config.trophyPopups = !config.trophyPopups;
+                        saveConfig(config);
+                        statusMsg = config.trophyPopups
+                            ? "Notificacoes de trofeu: LIGADAS"
+                            : "Notificacoes de trofeu: DESLIGADAS";
+                        break;
+                    }
                     case SWITCH_BTN_Y: {
                         raLoadOfflineSummary(config.trophiesPath, summary.username, summary);
                         statusMsg = "Atualizado!";
@@ -443,6 +451,14 @@ static void openAchievementsModal(
         SDL_RenderFillRect(renderer, &topBar);
 
         drawText(renderer, font, "Conquistas & Trofeus", box.x + 28, box.y + 22, {255, 255, 255, 255});
+        drawText(
+            renderer,
+            smallFont,
+            std::string("Pop-up na tela: ") + (config.trophyPopups ? "Ligado" : "Desligado"),
+            box.x + box.w - 270,
+            box.y + 26,
+            config.trophyPopups ? SDL_Color{120, 235, 150, 255} : SDL_Color{255, 140, 140, 255}
+        );
 
         // Summary bar: Total Points + Platinum / Gold / Silver / Bronze pixel-art icons
         SDL_Rect sumBar{box.x + 28, box.y + 66, box.w - 56, 66};
@@ -510,7 +526,7 @@ static void openAchievementsModal(
         if (!statusMsg.empty()) {
             drawText(renderer, smallFont, statusMsg, box.x + 28, box.y + box.h - 68, {120, 235, 150, 255});
         }
-        drawText(renderer, smallFont, "(A) Ver Trofeus do Jogo   (Y) Atualizar   (B) Voltar", box.x + 28, box.y + box.h - 36, {220, 220, 230, 255});
+        drawText(renderer, smallFont, "(A) Ver Trofeus   (X) Ligar/Desligar Pop-up   (Y) Atualizar   (B) Voltar", box.x + 28, box.y + box.h - 36, {220, 220, 230, 255});
         SDL_RenderPresent(renderer);
     }
 }

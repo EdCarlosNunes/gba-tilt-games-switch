@@ -118,6 +118,7 @@ bool loadConfig(AppConfig& cfg) {
             else if (key == "show_bezel") cfg.bezelMode = (val == "1" || val == "true") ? 0 : 6;
             else if (key == "favorites_only") cfg.favoritesOnly = (val == "1" || val == "true");
             else if (key == "auto_fetch_covers") cfg.autoFetchCovers = (val == "1" || val == "true");
+            else if (key == "trophy_popups") cfg.trophyPopups = (val == "1" || val == "true");
             else if (key == "favorite" && !val.empty()) cfg.favorites.push_back(val);
         }
     }
@@ -169,6 +170,7 @@ bool saveConfig(const AppConfig& cfg) {
     out << "bezel_mode=" << cfg.bezelMode << "\n";
     out << "favorites_only=" << (cfg.favoritesOnly ? 1 : 0) << "\n";
     out << "auto_fetch_covers=" << (cfg.autoFetchCovers ? 1 : 0) << "\n";
+    out << "trophy_popups=" << (cfg.trophyPopups ? 1 : 0) << "\n";
     for (const auto& fav : cfg.favorites) {
         out << "favorite=" << fav << "\n";
     }

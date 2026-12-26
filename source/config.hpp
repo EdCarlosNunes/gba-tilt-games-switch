@@ -27,6 +27,7 @@ struct AppConfig {
     int bezelMode = 0; // 0: NSO, 1: Blue, 2: Purple, 3: Green, 4: Red, 5: Yellow, 6: None
     bool favoritesOnly = false;
     bool autoFetchCovers = true;
+    bool trophyPopups = true;
     std::vector<std::string> favorites;
 
     bool isFavorite(const std::string& filename) const;

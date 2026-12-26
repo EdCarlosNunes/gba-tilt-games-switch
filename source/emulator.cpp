@@ -442,7 +442,9 @@ EmuExitReason runGbaEmulator(
         if (paused) {
             drawPauseOverlay(renderer, pauseFont, pauseSel, config, statusMsg);
         }
-        raSession.renderPopups(renderer, pauseFont, smallFont, trophyIcons);
+        if (config.trophyPopups) {
+            raSession.renderPopups(renderer, pauseFont, smallFont, trophyIcons);
+        }
 
         SDL_RenderPresent(renderer);
     }
