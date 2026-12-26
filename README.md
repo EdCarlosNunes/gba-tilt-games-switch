@@ -31,6 +31,7 @@
 - **Sistema de Troféus Offline com Pop-up estilo PS5:**
   - Funciona **100% offline** (sem precisar de internet nem API) para qualquer jogo de GBA!
   - **12 troféus por jogo** (Bronze, Prata, Ouro e Platina) com pop-up animado estilo PlayStation 5 na tela, contagem abaixo da foto do usuário e lista detalhada de conquistas ao clicar em cada jogo.
+  - **Ativar / Desativar Notificações:** dentro da aba **Conquistas & Troféus**, aperte **`X`** para ligar ou desligar o pop-up na tela (os troféus continuam sendo contabilizados normalmente mesmo com o pop-up desligado).
 
 ---
 
